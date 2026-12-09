@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正在进入游戏…</title>
+<script>
+(function () {
+  var m = location.pathname.match(/\/room\/([A-Za-z0-9_-]+)/);
+  if (m) {
+    location.replace('https://pzjg.duckdns.org/room/' + m[1]);
+  } else {
+    document.addEventListener('DOMContentLoaded', function () {
+      document.body.innerHTML = '<p style="font-family:sans-serif;text-align:center;margin-top:40vh;">房间链接不对，请从群里重新点链接进入。</p>';
+    });
+  }
+})();
+</script>
+</head>
+<body><p style="font-family:sans-serif;text-align:center;margin-top:40vh;">正在进入游戏…</p></body>
+</html>
